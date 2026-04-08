@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "733900109445",
+    "project_id": "starting-point-bfd03",
+    "storage_bucket": "starting-point-bfd03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733900109445:android:514c8556f57dd688d81bec",
+        "android_client_info": {
+          "package_name": "com.startingpoint.starting_point"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4x9RHMBEaI3Ft-sRruA5DJ5RvGojwG2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
