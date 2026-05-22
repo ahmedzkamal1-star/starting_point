@@ -18,29 +18,74 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="ون بيكسل - منصة تعليمية متطورة للطلاب والمدرسين لتجربة تعلم فريدة ومتميزة.">
+  <meta name="keywords" content="تعليم, منصة تعليمية, دروس, كورسات, ون بيكسل, ون بيكسل, استذكار">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="starting_point">
+  <meta name="apple-mobile-web-app-title" content="ون بيكسل">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>starting_point</title>
+  <title>ون بيكسل | One Pixel</title>
   <link rel="manifest" href="manifest.json">
 </head>
-<body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
+  <style>
+    body {
+      background-color: #0d0d12;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .loader-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .loader {
+      width: 60px;
+      height: 60px;
+      border: 5px solid rgba(138, 43, 226, 0.1);
+      border-radius: 50%;
+      border-top: 5px solid #8a2be2;
+      animation: spin 1s linear infinite;
+      box-shadow: 0 0 15px rgba(138, 43, 226, 0.2);
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .loading-text {
+      color: white;
+      margin-top: 20px;
+      font-size: 18px;
+      letter-spacing: 2px;
+      opacity: 0.8;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+  </style>
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
+  <div class="loader-container" id="loading-indicator">
+    <div class="loader"></div>
+    <div class="loading-text">جاري تحميل المنصة...</div>
+  </div>
+
   <script src="flutter_bootstrap.js" async></script>
-</body>
+  <script>
+    window.addEventListener('load', function(ev) {
+      // The loading indicator is removed by Flutter once it starts rendering
+    });
+  </script>
 </html>

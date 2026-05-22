@@ -1,10 +1,10 @@
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 
 class UpdateService {
-  static final _firestore = FirebaseFirestore.instance;
+  static final _supabase = Supabase.instance.client;
 
   /// فحص إذا كان هناك تحديث جديد متاح
   static Future<Map<String, dynamic>?> checkForUpdate() async {
@@ -13,15 +13,18 @@ class UpdateService {
       PackageInfo packageInfo = await PackageInfo.fromPlatform();
       String currentVersion = packageInfo.version;
 
-      // 2. جلب معلومات الإصدار من Firestore
-      DocumentSnapshot doc = await _firestore.collection('app_config').doc('version').get();
+      // 2. جلب معلومات الإصدار من Supabase مع مهلة زمنية لمنع التعليق
+      final doc = await _supabase.from('app_config')
+          .select()
+          .eq('id', 'version')
+          .maybeSingle()
+          .timeout(const Duration(seconds: 5));
       
-      if (!doc.exists) return null;
+      if (doc == null) return null;
 
-      final data = doc.data() as Map<String, dynamic>;
-      String latestVersion = data['latest_version'] ?? '1.0.0';
-      String downloadUrl = data['download_url'] ?? '';
-      bool isForced = data['is_forced'] ?? false;
+      String latestVersion = doc['latest_version'] ?? '1.0.0';
+      String downloadUrl = doc['download_url'] ?? '';
+      bool isForced = doc['is_forced'] ?? false;
 
       // 3. مقارنة الإصدارات
       if (_isNewerVersion(latestVersion, currentVersion)) {
@@ -51,8 +54,8 @@ class UpdateService {
   }
 
   /// إظهار نافذة التحديث
-  static void showUpdateDialog(BuildContext context, Map<String, dynamic> updateInfo) {
-    showDialog(
+  static Future<bool?> showUpdateDialog(BuildContext context, Map<String, dynamic> updateInfo) {
+    return showDialog<bool?>(
       context: context,
       barrierDismissible: !updateInfo['isForced'],
       builder: (context) => WillPopScope(
@@ -70,7 +73,7 @@ class UpdateService {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'يتوفر إصدار جديد (${updateInfo['latestVersion']}) من تطبيق "نقطة البداية". يرجى التحديث للحصول على أحدث الميزات وتحسينات الأمان.',
+                'يتوفر إصدار جديد (${updateInfo['latestVersion']}) من تطبيق "One Pixel". يرجى التحديث للحصول على أحدث الميزات وتحسينات الأمان.',
                 style: const TextStyle(height: 1.5),
               ),
               if (updateInfo['isForced'])

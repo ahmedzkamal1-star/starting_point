@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "990067833708",
+    "firebase_url": "https://starting-point-30494-default-rtdb.firebaseio.com",
+    "project_id": "starting-point-30494",
+    "storage_bucket": "starting-point-30494.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990067833708:android:d9cd39c8bc55bffd091149",
+        "android_client_info": {
+          "package_name": "com.onepixel.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990067833708-qlhtm6jcrbh21lthca620f3p8b3va5gv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXF1xL_adFM7E-H5t_THpvG6mkhCYazNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990067833708-qlhtm6jcrbh21lthca620f3p8b3va5gv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990067833708:android:511a657b31ab5259091149",
+        "android_client_info": {
+          "package_name": "com.startingpoint.starting_point"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "990067833708-9hg2e2s7fcakefvjdlk88og13ueertuj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.startingpoint.starting_point",
+            "certificate_hash": "ed0f73eaeb7ec0a7de18e914beef8c5b82a4739d"
+          }
+        },
+        {
+          "client_id": "990067833708-qlhtm6jcrbh21lthca620f3p8b3va5gv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXF1xL_adFM7E-H5t_THpvG6mkhCYazNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990067833708-qlhtm6jcrbh21lthca620f3p8b3va5gv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

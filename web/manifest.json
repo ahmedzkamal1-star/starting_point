@@ -1,11 +1,11 @@
 {
-    "name": "starting_point",
-    "short_name": "starting_point",
+    "name": "ون بيكسل - One Pixel",
+    "short_name": "ون بيكسل",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0A0E17",
+    "theme_color": "#4FA8FB",
+    "description": "منصة تعليمية متطورة للطلاب والمدرسين لتجربة تعلم فريدة ومتميزة.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

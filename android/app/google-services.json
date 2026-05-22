@@ -1,26 +1,41 @@
 {
   "project_info": {
-    "project_number": "733900109445",
-    "project_id": "starting-point-bfd03",
-    "storage_bucket": "starting-point-bfd03.firebasestorage.app"
+    "project_number": "990067833708",
+    "firebase_url": "https://starting-point-30494.firebaseio.com",
+    "project_id": "starting-point-30494",
+    "storage_bucket": "starting-point-30494.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:733900109445:android:514c8556f57dd688d81bec",
+        "mobilesdk_app_id": "1:990067833708:android:d9cd39c8bc55bffd091149",
         "android_client_info": {
-          "package_name": "com.startingpoint.starting_point"
+          "package_name": "com.onepixel.app",
+          "certificate_hash": [
+            "ed0f73eaeb7ec0a7de18e914beef8c5b82a4739d",
+            "dce34fd8ad83ca4aee3fb226affb5c812f88776fafab686d53a1aa5981cdc2bf"
+          ]
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "990067833708-6kd4lq797d7n6q9q77m00c0v8t8b8p8p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyB4x9RHMBEaI3Ft-sRruA5DJ5RvGojwG2I"
+          "current_key": "AIzaSyAcL9mXDZn9n-JH1kNRy_GHIT4zNKtjyC4"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "990067833708-6kd4lq797d7n6q9q77m00c0v8t8b8p8p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
